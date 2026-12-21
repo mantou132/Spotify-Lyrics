@@ -1,0 +1,282 @@
+{
+  "sponsorsText": {
+    "message": "إن كانت هذه الإضافة مفيدة لك، فيُرجى دعم المطوّر:"
+  },
+
+  "extensionName": {
+    "message": "SLyrics",
+    "description": "Name of the extension"
+  },
+
+  "extensionDescription": {
+    "message": "عرض فوري لكلمات الأغنية المتزامنة في نافذة صورة داخل صورة",
+    "description": "Description of the extension"
+  },
+
+  "actionDisableTitle": {
+    "message": "عرض كلمات أخرى بعد فتح الكلمات",
+    "description": "Browser action disable title"
+  },
+
+  "actionEnableTitle": {
+    "message": "جرّب كلمات أخرى",
+    "description": "Browser action enable title"
+  },
+
+  "popupMissMatch": {
+    "message": "لا توجد أغانٍ متاحة حاليًا",
+    "description": "The currently playing song was not found on the lyrics service."
+  },
+
+  "popupConfirmTip": {
+    "message": "هل تريد حفظ هذا التغيير؟",
+    "description": "Request confirmation from the user"
+  },
+
+  "popupConfirmSave": {
+    "message": "حفظ",
+    "description": "Save user selection"
+  },
+
+  "popupConfirmCancel": {
+    "message": "إلغاء",
+    "description": "Cancel manually set lyrics"
+  },
+
+  "popupMatchDescription1": {
+    "message": "جرّب كلمات أخرى أو",
+    "description": "Lyric matching description1"
+  },
+
+  "popupMatchDescription2": {
+    "message": "استخدم الافتراضي",
+    "description": "Lyric matching use default"
+  },
+
+  "popupMatchDescription3": {
+    "message": "",
+    "description": "Lyric matching description3"
+  },
+
+  "optionsSaveTip1": {
+    "message": "بدّل الأغنية لتسري التغييرات",
+    "description": "Some tips for saving options"
+  },
+
+  "optionsSaveTip2": {
+    "message": "أعد فتح الكلمات لتسري التغييرات",
+    "description": "Some tips for saving options"
+  },
+
+  "optionsFontSize": {
+    "message": "حجم خط الكلمات",
+    "description": "Specify lyrics font size"
+  },
+
+  "optionsFontSizeDetail": {
+    "message": "هذا حجم نسبي، ويُعامل عرض نافذة الكلمات على أنه 640 بكسل",
+    "description": "Specify font size detail"
+  },
+
+  "optionsFontFamily": {
+    "message": "عائلة خط الكلمات",
+    "description": "Specify lyrics font family"
+  },
+
+  "optionsLyricsAlign": {
+    "message": "محاذاة الكلمات",
+    "description": "Specify alignment"
+  },
+
+  "optionsHDCover": {
+    "message": "استخدام الغلاف عالي الدقة خلفيةً للكلمات",
+    "description": "Use high-resolution cover as the lyrics background"
+  },
+
+  "optionsHDCoverDetail": {
+    "message": "الرجوع إلى الغلاف المموَّه عند تعذّر تحميل الغلاف عالي الدقة",
+    "description": "Use high-resolution cover as the lyrics background detail"
+  },
+
+  "optionsUseUnreviewedLyrics": {
+    "message": "استخدام الكلمات غير المراجَعة",
+    "description": "Use unreviewed lyrics"
+  },
+
+  "optionsUseUnreviewedLyricsDetail": {
+    "message": "استخدام الكلمات التي رفعها مستخدمون آخرون ولم تُراجَع",
+    "description": "Use unreviewed lyrics detail"
+  },
+
+  "optionsShowLyrics": {
+    "message": "عرض الغلاف فقط",
+    "description": "Only show cover option"
+  },
+
+  "optionsShowCleanLyrics": {
+    "message": "عرض الكلمات المنقّحة",
+    "description": "Show clean lyrics option"
+  },
+
+  "optionsShowCleanLyricsDetail": {
+    "message": "إخفاء معلومات المؤلف والمنتج",
+    "description": "Show clean lyrics option detail"
+  },
+
+  "optionsTraditionalChineseLyrics": {
+    "message": "كلمات بالصينية التقليدية",
+    "description": "Lyrics use traditional chinese"
+  },
+
+  "optionsLyricsTransform": {
+    "message": "تحويل الكلمات"
+  },
+
+  "optionsLyricsServer": {
+    "message": "خادم الكلمات"
+  },
+
+  "optionsLyricsTransformDetail": {
+    "message": "عند استخدام الصينية المبسّطة، يُحاوَل تحميل الكلمات المترجمة"
+  },
+
+  "optionsLyricsPosition": {
+    "message": "مكان ظهور الكلمات",
+    "description": "Lyrics position option"
+  },
+
+  "optionsToggleShortcut": {
+    "message": "الاختصار",
+    "description": "Toggle show lyrics shortcut"
+  },
+
+  "optionsToggleShortcutDetail": {
+    "message": "عندما يكون تطبيق الويب في التركيز، يمكنك استخدام الاختصارات لفتح الكلمات وإغلاقها. الاختصار العام: chrome://extensions/shortcuts",
+    "description": "Toggle show lyrics shortcut detail"
+  },
+
+  "menusFeedback": {
+    "message": "الملاحظات",
+    "description": "Feedback context menus item"
+  },
+
+  "menusWelcome": {
+    "message": "الترحيب",
+    "description": "Welcome menus item"
+  },
+
+  "menusRateMe": {
+    "message": "قيّم هذه الإضافة",
+    "description": "Rate me context menus item"
+  },
+
+  "pageButtonTitle": {
+    "message": "الكلمات",
+    "description": "Lyrics button title"
+  },
+
+  "pageTipError": {
+    "message": "خطأ",
+    "description": "Load lyrics error tip"
+  },
+
+  "pageTipNoLyrics": {
+    "message": "لا توجد كلمات",
+    "description": "No lyrics tip"
+  },
+
+  "pageTipLoading": {
+    "message": "جارٍ التحميل...",
+    "description": "Loading lyrics tip"
+  },
+
+  "pageTipWaiting": {
+    "message": "بانتظار التشغيل...",
+    "description": "Waiting for music tip"
+  },
+
+  "pageEditorOpenValid": {
+    "message": "يُرجى فتح الكلمات أولًا",
+    "description": "Open LRC editor fail tip"
+  },
+
+  "pageEditorTitle": {
+    "message": "محرر LRC",
+    "description": "LRC editor title"
+  },
+
+  "pageEditorSearch": {
+    "message": "البحث عن الكلمات",
+    "description": "Search lyrics tip"
+  },
+
+  "pageEditorPlaybackRate": {
+    "message": "سرعة التشغيل",
+    "description": "Audio playback rate"
+  },
+
+  "pageEditorOffset": {
+    "message": "الإزاحة العامة",
+    "description": "Lyrics offset lable"
+  },
+
+  "pageEditorOffsetDetail": {
+    "message": "إزاحة 0.1 ثانية",
+    "description": "Lyrics offset button title"
+  },
+
+  "pageEditorClearAll": {
+    "message": "مسح الكل",
+    "description": "Cleaer all lyrics"
+  },
+
+  "pageEditorSeek": {
+    "message": "انتقال",
+    "description": "Track seek tip"
+  },
+
+  "pageEditorAddLyrics1": {
+    "message": "الصق أو",
+    "description": "Paste or upload lyrics"
+  },
+
+  "pageEditorAddLyrics2": {
+    "message": "اختر",
+    "description": "Paste or upload lyrics"
+  },
+
+  "pageEditorAddLyrics3": {
+    "message": "كلمات",
+    "description": "Paste or upload lyrics"
+  },
+
+  "pageEditorMarkLine": {
+    "message": "وسم السطر",
+    "description": "Mark line"
+  },
+
+  "pageEditorInsetLine": {
+    "message": "إدراج سطر",
+    "description": "Inset line"
+  },
+
+  "pageEditorReset": {
+    "message": "إعادة تعيين",
+    "description": "Reset remote and local lyrics"
+  },
+
+  "pageEditorDownload": {
+    "message": "تنزيل",
+    "description": "Download lyrics"
+  },
+
+  "pageEditorSave": {
+    "message": "حفظ",
+    "description": "Save lyrics"
+  },
+
+  "pageEditorSaveValid": {
+    "message": "يُرجى إضافة طابع زمني إلى كل سطر من النص",
+    "description": "Save lyrics valid tip"
+  }
+}
