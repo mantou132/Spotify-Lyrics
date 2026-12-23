@@ -26,7 +26,7 @@ jobs:
           echo "DIST_PATH=${DIST_PATH}" >> $GITHUB_ENV
           echo ${DIST_PATH}
 
-      # one zip for firefox, chrome and edge
+      # firefox
       - run: yarn run build
       - run: npx web-ext --config web-ext.config.js build
 
@@ -42,6 +42,11 @@ jobs:
           xpi-path: ${{ env.DIST_PATH }}.zip
           jwt-issuer: ${{ secrets.FIREFOX_API_KEY }}
           jwt-secret: ${{ secrets.FIREFOX_API_SECRET }}
+
+      # chrome and edge (Edge MV3 rejects background.scripts)
+      - run: |
+          node -e "const fs = require('fs'), m = JSON.parse(fs.readFileSync('extension/manifest.json', 'utf8')); delete m.background.scripts; fs.writeFileSync('extension/manifest.json', JSON.stringify(m, null, 2));"
+          npx web-ext --config web-ext.config.js build
 
       # - name: Upload to release
       #   uses: svenstaro/upload-release-action@v2
