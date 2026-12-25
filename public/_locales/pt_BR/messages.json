@@ -1,0 +1,282 @@
+{
+  "sponsorsText": {
+    "message": "Se esta extensão é útil para você, considere apoiar o autor:"
+  },
+
+  "extensionName": {
+    "message": "SLyrics",
+    "description": "Name of the extension"
+  },
+
+  "extensionDescription": {
+    "message": "Exibição instantânea de letras sincronizadas em uma janela picture-in-picture",
+    "description": "Description of the extension"
+  },
+
+  "actionDisableTitle": {
+    "message": "Ver outras letras depois de abrir as letras",
+    "description": "Browser action disable title"
+  },
+
+  "actionEnableTitle": {
+    "message": "Tentar outras letras",
+    "description": "Browser action enable title"
+  },
+
+  "popupMissMatch": {
+    "message": "Nenhuma música disponível no momento",
+    "description": "The currently playing song was not found on the lyrics service."
+  },
+
+  "popupConfirmTip": {
+    "message": "Salvar esta alteração?",
+    "description": "Request confirmation from the user"
+  },
+
+  "popupConfirmSave": {
+    "message": "Salvar",
+    "description": "Save user selection"
+  },
+
+  "popupConfirmCancel": {
+    "message": "Cancelar",
+    "description": "Cancel manually set lyrics"
+  },
+
+  "popupMatchDescription1": {
+    "message": "Tente outras letras ou",
+    "description": "Lyric matching description1"
+  },
+
+  "popupMatchDescription2": {
+    "message": "use as padrão",
+    "description": "Lyric matching use default"
+  },
+
+  "popupMatchDescription3": {
+    "message": "",
+    "description": "Lyric matching description3"
+  },
+
+  "optionsSaveTip1": {
+    "message": "Troque de música para aplicar",
+    "description": "Some tips for saving options"
+  },
+
+  "optionsSaveTip2": {
+    "message": "Reabra as letras para aplicar",
+    "description": "Some tips for saving options"
+  },
+
+  "optionsFontSize": {
+    "message": "Tamanho da fonte das letras",
+    "description": "Specify lyrics font size"
+  },
+
+  "optionsFontSizeDetail": {
+    "message": "Este é um tamanho relativo; a largura da janela de letras é considerada como 640 px",
+    "description": "Specify font size detail"
+  },
+
+  "optionsFontFamily": {
+    "message": "Família da fonte das letras",
+    "description": "Specify lyrics font family"
+  },
+
+  "optionsLyricsAlign": {
+    "message": "Alinhamento das letras",
+    "description": "Specify alignment"
+  },
+
+  "optionsHDCover": {
+    "message": "Usar a capa em alta resolução como fundo das letras",
+    "description": "Use high-resolution cover as the lyrics background"
+  },
+
+  "optionsHDCoverDetail": {
+    "message": "Usar a capa desfocada caso a capa em alta resolução não carregue",
+    "description": "Use high-resolution cover as the lyrics background detail"
+  },
+
+  "optionsUseUnreviewedLyrics": {
+    "message": "Usar letras não revisadas",
+    "description": "Use unreviewed lyrics"
+  },
+
+  "optionsUseUnreviewedLyricsDetail": {
+    "message": "Usar letras enviadas por outros usuários, mas ainda não revisadas",
+    "description": "Use unreviewed lyrics detail"
+  },
+
+  "optionsShowLyrics": {
+    "message": "Mostrar apenas a capa",
+    "description": "Only show cover option"
+  },
+
+  "optionsShowCleanLyrics": {
+    "message": "Mostrar letras limpas",
+    "description": "Show clean lyrics option"
+  },
+
+  "optionsShowCleanLyricsDetail": {
+    "message": "Ocultar informações de compositores e produtores",
+    "description": "Show clean lyrics option detail"
+  },
+
+  "optionsTraditionalChineseLyrics": {
+    "message": "Letras em chinês tradicional",
+    "description": "Lyrics use traditional chinese"
+  },
+
+  "optionsLyricsTransform": {
+    "message": "Transformação das letras"
+  },
+
+  "optionsLyricsServer": {
+    "message": "Servidor de letras"
+  },
+
+  "optionsLyricsTransformDetail": {
+    "message": "Ao usar chinês simplificado, tentar carregar as letras traduzidas"
+  },
+
+  "optionsLyricsPosition": {
+    "message": "Onde as letras são exibidas",
+    "description": "Lyrics position option"
+  },
+
+  "optionsToggleShortcut": {
+    "message": "Atalho",
+    "description": "Toggle show lyrics shortcut"
+  },
+
+  "optionsToggleShortcutDetail": {
+    "message": "Quando o aplicativo web estiver em foco, use atalhos para abrir e fechar as letras; atalho global: chrome://extensions/shortcuts",
+    "description": "Toggle show lyrics shortcut detail"
+  },
+
+  "menusFeedback": {
+    "message": "Feedback",
+    "description": "Feedback context menus item"
+  },
+
+  "menusWelcome": {
+    "message": "Bem-vindo",
+    "description": "Welcome menus item"
+  },
+
+  "menusRateMe": {
+    "message": "Avaliar esta extensão",
+    "description": "Rate me context menus item"
+  },
+
+  "pageButtonTitle": {
+    "message": "Letras",
+    "description": "Lyrics button title"
+  },
+
+  "pageTipError": {
+    "message": "Erro",
+    "description": "Load lyrics error tip"
+  },
+
+  "pageTipNoLyrics": {
+    "message": "Sem letras",
+    "description": "No lyrics tip"
+  },
+
+  "pageTipLoading": {
+    "message": "Carregando...",
+    "description": "Loading lyrics tip"
+  },
+
+  "pageTipWaiting": {
+    "message": "Aguardando reprodução...",
+    "description": "Waiting for music tip"
+  },
+
+  "pageEditorOpenValid": {
+    "message": "Abra as letras primeiro",
+    "description": "Open LRC editor fail tip"
+  },
+
+  "pageEditorTitle": {
+    "message": "Editor LRC",
+    "description": "LRC editor title"
+  },
+
+  "pageEditorSearch": {
+    "message": "Pesquisar letras",
+    "description": "Search lyrics tip"
+  },
+
+  "pageEditorPlaybackRate": {
+    "message": "Velocidade de reprodução",
+    "description": "Audio playback rate"
+  },
+
+  "pageEditorOffset": {
+    "message": "Deslocamento global",
+    "description": "Lyrics offset lable"
+  },
+
+  "pageEditorOffsetDetail": {
+    "message": "Deslocamento de 0,1 s",
+    "description": "Lyrics offset button title"
+  },
+
+  "pageEditorClearAll": {
+    "message": "Limpar tudo",
+    "description": "Cleaer all lyrics"
+  },
+
+  "pageEditorSeek": {
+    "message": "Pular",
+    "description": "Track seek tip"
+  },
+
+  "pageEditorAddLyrics1": {
+    "message": "Cole ou",
+    "description": "Paste or upload lyrics"
+  },
+
+  "pageEditorAddLyrics2": {
+    "message": "escolha",
+    "description": "Paste or upload lyrics"
+  },
+
+  "pageEditorAddLyrics3": {
+    "message": "as letras",
+    "description": "Paste or upload lyrics"
+  },
+
+  "pageEditorMarkLine": {
+    "message": "Marcar linha",
+    "description": "Mark line"
+  },
+
+  "pageEditorInsetLine": {
+    "message": "Inserir linha",
+    "description": "Inset line"
+  },
+
+  "pageEditorReset": {
+    "message": "Redefinir",
+    "description": "Reset remote and local lyrics"
+  },
+
+  "pageEditorDownload": {
+    "message": "Baixar",
+    "description": "Download lyrics"
+  },
+
+  "pageEditorSave": {
+    "message": "Salvar",
+    "description": "Save lyrics"
+  },
+
+  "pageEditorSaveValid": {
+    "message": "Adicione uma marcação de tempo a cada linha de texto",
+    "description": "Save lyrics valid tip"
+  }
+}
