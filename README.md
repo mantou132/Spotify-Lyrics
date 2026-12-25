@@ -58,7 +58,7 @@ yarn run start:firebase
 Build:
 
 ```bash
-yarn run build:zip
+yarn run build
 
 # firebase deploy and config update
 # npm i -g firebase-tools
