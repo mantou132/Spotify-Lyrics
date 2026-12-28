@@ -327,6 +327,16 @@ class Line {
 
 export type Lyric = Line[] | null;
 
+export function formatLRCTime(s: number) {
+  // Round to the displayed precision first, so 59.996 becomes 01:00.00, not 00:60.00
+  const centiseconds = Math.round(s * 100);
+  const minStr = Math.floor(centiseconds / 6000)
+    .toString()
+    .padStart(2, '0');
+  const secStr = ((centiseconds % 6000) / 100).toFixed(2).padStart(5, '0');
+  return `${minStr}:${secStr}`;
+}
+
 export interface ParseLyricsOptions {
   cleanLyrics?: boolean;
   lyricsTransform?: Options['lyrics-transform'];

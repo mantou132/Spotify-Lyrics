@@ -5,7 +5,7 @@ import { theme } from '../../common/theme';
 import { events, sendEvent } from '../../common/ga';
 import { getCurrentAudio, lyricVideoIsOpen } from '../element';
 import { sharedData } from '../share-data';
-import { parseLyrics, Lyric } from '../lyrics';
+import { parseLyrics, formatLRCTime, Lyric } from '../lyrics';
 import { setSong } from '../store';
 import { OptionsAndI18n, optionsPromise } from '../options';
 
@@ -22,14 +22,6 @@ function initLyrics(text: string) {
       keepPlainText: true,
     }) || []
   );
-}
-
-function formatLRCTime(s: number) {
-  const minStr = Math.floor(s / 60)
-    .toString()
-    .padStart(2, '0');
-  const secStr = (s % 60).toFixed(2).padStart(5, '0');
-  return `${minStr}:${secStr}`;
 }
 
 function serializedLyrics(lyric: Exclude<Lyric, null>) {
