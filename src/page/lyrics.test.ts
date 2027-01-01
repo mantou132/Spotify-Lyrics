@@ -1,6 +1,6 @@
 import { expect, test, describe } from 'vitest';
 
-import { parseLyrics, Lyric, matchingLyrics, Song } from './lyrics';
+import { parseLyrics, formatLRCTime, Lyric, matchingLyrics, Song } from './lyrics';
 
 describe('parse lyrics', () => {
   test('edge case', () => {
@@ -27,6 +27,16 @@ describe('parse lyrics', () => {
       { startTime: 121, text: '編:' },
     ]);
     expect(parseLyrics('[02:01]编：', { cleanLyrics: true })).toEqual<Lyric>(null);
+  });
+});
+
+describe('format LRC time', () => {
+  test('seconds do not reach 60', () => {
+    expect(formatLRCTime(5.5)).toBe('00:05.50');
+    expect(formatLRCTime(59.994)).toBe('00:59.99');
+    expect(formatLRCTime(59.996)).toBe('01:00.00');
+    expect(formatLRCTime(119.999)).toBe('02:00.00');
+    expect(formatLRCTime(3661.239)).toBe('61:01.24');
   });
 });
 
