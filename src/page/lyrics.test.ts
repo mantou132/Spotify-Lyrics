@@ -28,6 +28,13 @@ describe('parse lyrics', () => {
     ]);
     expect(parseLyrics('[02:01]编：', { cleanLyrics: true })).toEqual<Lyric>(null);
   });
+  test('only trailing punctuation is removed', () => {
+    const text = (line: string) => parseLyrics(`[00:01]${line}`)?.[0].text;
+    expect(text('Hello, world')).toBe('Hello, world');
+    expect(text('Mr. Brown, hey?')).toBe('Mr. Brown, hey');
+    expect(text('Oh!')).toBe('Oh');
+    expect(text('你好，世界。')).toBe('你好, 世界');
+  });
 });
 
 describe('format LRC time', () => {
